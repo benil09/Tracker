@@ -1,0 +1,27 @@
+{
+  "name": "tracker",
+  "version": "1.0.0",
+  "description": "A backend service for a real-time tracking application inspired by platforms like **Zomato**, **Swiggy**, or **Uber**.   This project handles order creation, driver/delivery partner assignment, real-time location updates, and status tracking using **Node.js**, **Express**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benil09/Tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/benil09/Tracker/issues"
+  },
+  "homepage": "https://github.com/benil09/Tracker#readme",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
