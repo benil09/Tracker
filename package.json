@@ -4,7 +4,8 @@
   "description": "A backend service for a real-time tracking application inspired by platforms like **Zomato**, **Swiggy**, or **Uber**.   This project handles order creation, driver/delivery partner assignment, real-time location updates, and status tracking using **Node.js**, **Express**",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
   },
   "repository": {
     "type": "git",
